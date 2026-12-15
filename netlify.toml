@@ -1,0 +1,6 @@
+# Plain static site: one hand-written HTML page, no framework, no dependencies.
+# The page isn't named index.html, so the build copies it into dist/ as
+# index.html (served at "/") and also keeps it under its original name.
+[build]
+  command = "mkdir -p dist && cp 'Casa de Carnes 3 Irmãos.html' dist/index.html && cp 'Casa de Carnes 3 Irmãos.html' dist/"
+  publish = "dist"
